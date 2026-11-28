@@ -16,5 +16,3 @@ Marpora is an early open-source prototype under the MIT license. Start with the 
 ---
 
 **本地写作，自由呈现。** Marpora 是轻量、本地优先的 Markdown 与 Marp 桌面编辑器，支持中英文，macOS 优先。项目正在原型阶段，欢迎试用、反馈和参与开发。
-
-An independent project, not affiliated with Typora or the Marp team.
